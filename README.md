@@ -124,4 +124,4 @@ npm test
 - The core logic is written as a pure, reusable function
 - Automated tests validate correctness and edge cases
 - Numerical precision is handled using tolerance-based testing
-- The solution is deterministic, efficient, and interview-ready
+- The solution is deterministic and efficient
